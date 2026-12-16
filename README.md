@@ -36,7 +36,7 @@ Hands-on Splunk SIEM log analysis and threat-hunting documentation covering 14 i
 index=* EventID=1
 | sort 0 _time
 | table _time Computer ParentUser ParentImage ParentCommandLine Image CommandLine
-
+```
 
  **Sysmon Network (EventID=3), File Create (EventID=11), Registry (EventID=13), and DNS (EventID=22)**
 index=* EventID IN (3, 11, 13, 22)
