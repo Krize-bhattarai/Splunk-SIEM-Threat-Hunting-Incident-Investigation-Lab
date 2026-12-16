@@ -86,6 +86,7 @@ Day 13: System Information Discovery
 
 Day 14: User Discovery Investigation
 
+## Screenshots
 
 <img width="1351" height="955" alt="splunk" src="https://github.com/user-attachments/assets/0fa3c865-3aab-49e4-92e3-c53a6d82d697" />
 
