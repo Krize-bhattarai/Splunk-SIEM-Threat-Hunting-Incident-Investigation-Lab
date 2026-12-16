@@ -1,8 +1,8 @@
 # Splunk SIEM Threat Hunting & Log Analysis Lab
 
 ## Overview
-
-Hands-on Splunk SIEM log analysis and threat-hunting documentation covering 14 investigation scenarios across Windows, PowerShell, and authentication telemetry[cite: 10, 11]. The work focuses on writing Search Processing Language (SPL) queries, validating field extractions against `_raw`, tracing parent-child process execution, and reconstructing chronological timelines.
+## https://app.haxcamp.com/challenges/14-days-splunk-siem-challenge
+Hands-on Splunk SIEM log analysis and threat-hunting via haxcamp, documentation covering 14 investigation scenarios across Windows, PowerShell, and authentication telemetry. The work focuses on writing Search Processing Language (SPL) queries, validating field extractions against `_raw`, tracing parent-child process execution, and reconstructing chronological timelines.
 
 ---
 
